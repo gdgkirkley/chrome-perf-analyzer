@@ -1,0 +1,23 @@
+{
+  "name": "perf-scripts",
+  "version": "1.0.0",
+  "description": "Performance analysis utilities for Chrome traces",
+  "bin": {
+    "compress-flamegraph": "./compress-flamegraph.js",
+    "analyze-flamegraph": "./analyze-flamegraph.js"
+  },
+  "scripts": {
+    "compress": "node compress-flamegraph.js"
+  },
+  "keywords": [
+    "performance",
+    "chrome",
+    "flamegraph",
+    "trace"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "source-map": "^0.7.6"
+  }
+}
